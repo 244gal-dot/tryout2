@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Tryout" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/surf_ocean_blue</item>
+        <item name="colorSecondary">@color/surf_sunset_orange</item>
+        <item name="android:windowBackground">@color/surf_sand</item>
+    </style>
+
+    <style name="Theme.Tryout" parent="Base.Theme.Tryout" />
+</resources>

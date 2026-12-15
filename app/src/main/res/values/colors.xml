@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Vintage Surf Palette: הרוח בשבילך -->
+    <color name="vintage_sand">#F4E8D1</color>
+    <color name="vintage_teal">#2B6B6B</color>
+    <color name="vintage_orange">#E07A5F</color>
+    <color name="vintage_dark">#2E2E2E</color>
+    <color name="vintage_card_bg">#FFFBF2</color>
+    <color name="vintage_border">#8C7A5B</color>
+
+    <!-- Aliases for compatibility -->
+    <color name="surf_sand">#F4E8D1</color>
+    <color name="surf_sand_dark">#E8D7B8</color>
+    <color name="surf_ocean_blue">#2B6B6B</color>
+    <color name="surf_sunset_orange">#E07A5F</color>
+    <color name="surf_card_bg">#FFFBF2</color>
+    <color name="surf_text_muted">#7F8C8D</color>
+</resources>

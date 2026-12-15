@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "707302448988",
+    "project_id": "gal1-ee027",
+    "storage_bucket": "gal1-ee027.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:707302448988:android:4d62b38dc580304ab5eb99",
+        "android_client_info": {
+          "package_name": "com.gal.tryout"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMyiT-JVgJgqBK2U_JTHoPxE-k_P6RfWA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
